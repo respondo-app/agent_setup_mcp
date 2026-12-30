@@ -69,7 +69,7 @@ Ask for a plan with `setup_plan`. Review it before allowing `setup_apply`. If yo
 | `widget:read` | Get installation guidance and verify the widget |
 
 - **Knowledge sync** replaces the entire `repo` set. Send all documents you want to keep together, including unchanged files. Only share content approved for customer support.
-- **Widget preview** — when calling `widget_install_guide`, set `language` to `"en"`. If the snippet includes a temporary `data-preview-token` attribute, remove the entire attribute before committing or deploying the snippet.
+- **Widget preview** — when calling `widget_install_guide`, set `language` to `"en"`. Use the temporary preview token only for private testing. Before committing or deploying the snippet, remove the entire `data-preview-token` attribute in HTML or the `dataset.previewToken` assignment in JavaScript. Check that the token value is gone.
 - **Go live** requires a person to review and release the draft in Respondo. Connecting the assistant does not turn on the agent for visitors.
 
 When finished, revoke access in **Settings → Connected agents**. Run `unset RESPONDO_AGENT_TOKEN` to clear the variable from your shell. Clearing the variable alone does not revoke the token.
